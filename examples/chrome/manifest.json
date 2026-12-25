@@ -1,0 +1,7 @@
+{
+  "manifest_version": 3,
+  "name": "ctx-vault dashboard",
+  "version": "1.0.0",
+  "action": {"default_title": "Open local savings dashboard"},
+  "background": {"service_worker": "open.js"}
+}
